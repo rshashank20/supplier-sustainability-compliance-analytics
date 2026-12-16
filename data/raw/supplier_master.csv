@@ -1,0 +1,51 @@
+supplier_id,supplier_name,country,supplier_category,annual_procurement_spend_usd,supplier_criticality,risk_exposure_category,responsible_procurement_manager
+SUP-001,Crest Technologies 01 (Simulated),India,Printed Circuit Boards,7150000,High,Medium,M. Chen
+SUP-002,Apex Systems 02 (Simulated),China,Semiconductor Assembly,12520000,High,High,D. Kim
+SUP-003,Forge Electronics 03 (Simulated),Vietnam,Power Supply Units,15750000,Medium,Medium,E. Kowalski
+SUP-004,Forge Manufacturing 04 (Simulated),Malaysia,Enclosures & Sheet Metal,3830000,Medium,Medium,P. Nguyen
+SUP-005,Crest Manufacturing 05 (Simulated),Thailand,Cables & Connectors,8860000,Medium,Medium,M. Chen
+SUP-006,Cobalt Technologies 06 (Simulated),Mexico,Cooling & Fans,10040000,High,Low,R. Singh
+SUP-007,Vertex Components 07 (Simulated),Poland,Storage Devices,15710000,Medium,Low,M. Chen
+SUP-008,Vertex Works 08 (Simulated),Czechia,Packaging Materials,46080000,High,Low,D. Kim
+SUP-009,Crest Components 09 (Simulated),Taiwan,Printed Circuit Boards,7210000,Low,Medium,P. Nguyen
+SUP-010,Forge Works 10 (Simulated),South Korea,Semiconductor Assembly,4080000,High,Medium,A. Rao
+SUP-011,Harbor Electronics 11 (Simulated),India,Power Supply Units,50120000,High,High,D. Kim
+SUP-012,Axis Electronics 12 (Simulated),China,Enclosures & Sheet Metal,15660000,High,Medium,J. Novak
+SUP-013,Nova Components 13 (Simulated),Vietnam,Cables & Connectors,7840000,Medium,Medium,R. Singh
+SUP-014,Forge Technologies 14 (Simulated),Malaysia,Cooling & Fans,15750000,Medium,Low,J. Novak
+SUP-015,Lumen Manufacturing 15 (Simulated),Thailand,Storage Devices,6090000,Low,Medium,A. Rao
+SUP-016,Granite Solutions 16 (Simulated),Mexico,Packaging Materials,3980000,Low,Medium,A. Rao
+SUP-017,Summit Solutions 17 (Simulated),Poland,Printed Circuit Boards,15800000,Low,Medium,J. Novak
+SUP-018,Prime Industries 18 (Simulated),Czechia,Semiconductor Assembly,23680000,High,Low,K. Tan
+SUP-019,Orion Components 19 (Simulated),Taiwan,Power Supply Units,12550000,Medium,Medium,R. Singh
+SUP-020,Stellar Electronics 20 (Simulated),South Korea,Enclosures & Sheet Metal,11890000,High,High,K. Tan
+SUP-021,Meridian Electronics 21 (Simulated),India,Cables & Connectors,9920000,High,Low,S. Patel
+SUP-022,Axis Electronics 22 (Simulated),China,Cooling & Fans,11030000,Low,Medium,R. Singh
+SUP-023,Granite Systems 23 (Simulated),Vietnam,Storage Devices,65540000,High,Low,E. Kowalski
+SUP-024,Lumen Works 24 (Simulated),Malaysia,Packaging Materials,5860000,Medium,High,M. Chen
+SUP-025,Axis Solutions 25 (Simulated),Thailand,Printed Circuit Boards,19790000,High,High,A. Rao
+SUP-026,Vector Manufacturing 26 (Simulated),Mexico,Semiconductor Assembly,5580000,Medium,High,M. Chen
+SUP-027,Vertex Works 27 (Simulated),Poland,Power Supply Units,12310000,Low,High,D. Kim
+SUP-028,Cobalt Components 28 (Simulated),Czechia,Enclosures & Sheet Metal,11440000,Medium,Low,L. Garcia
+SUP-029,Meridian Electronics 29 (Simulated),Taiwan,Cables & Connectors,13760000,High,Medium,P. Nguyen
+SUP-030,Granite Manufacturing 30 (Simulated),South Korea,Cooling & Fans,23290000,High,Medium,J. Novak
+SUP-031,Forge Solutions 31 (Simulated),Thailand,Storage Devices,10620000,Medium,Low,E. Kowalski
+SUP-032,Atlas Electronics 32 (Simulated),Czechia,Packaging Materials,9760000,Medium,High,P. Nguyen
+SUP-033,Prime Electronics 33 (Simulated),South Korea,Printed Circuit Boards,9890000,Medium,High,J. Novak
+SUP-034,Cobalt Systems 34 (Simulated),Vietnam,Semiconductor Assembly,18370000,High,High,J. Novak
+SUP-035,Prime Components 35 (Simulated),India,Power Supply Units,12560000,High,Low,P. Nguyen
+SUP-036,Vertex Solutions 36 (Simulated),Malaysia,Enclosures & Sheet Metal,22130000,High,Medium,K. Tan
+SUP-037,Axis Components 37 (Simulated),Taiwan,Cables & Connectors,23870000,High,Medium,J. Novak
+SUP-038,Crest Works 38 (Simulated),Taiwan,Cooling & Fans,6830000,Medium,Low,M. Chen
+SUP-039,Lumen Components 39 (Simulated),China,Storage Devices,20990000,High,Medium,D. Kim
+SUP-040,Summit Electronics 40 (Simulated),Malaysia,Packaging Materials,7160000,Low,Low,D. Kim
+SUP-041,Prime Industries 41 (Simulated),South Korea,Cooling & Fans,25550000,High,Medium,R. Singh
+SUP-042,Orion Electronics 42 (Simulated),India,Printed Circuit Boards,3330000,Medium,Medium,A. Rao
+SUP-043,Vertex Industries 43 (Simulated),Thailand,Enclosures & Sheet Metal,6950000,Medium,Low,P. Nguyen
+SUP-044,Apex Solutions 44 (Simulated),Malaysia,Printed Circuit Boards,7980000,Medium,High,E. Kowalski
+SUP-045,Harbor Industries 45 (Simulated),South Korea,Cooling & Fans,560000,Medium,Medium,A. Rao
+SUP-046,Prime Technologies 46 (Simulated),Vietnam,Printed Circuit Boards,8240000,Low,Low,L. Garcia
+SUP-047,Axis Systems 47 (Simulated),Taiwan,Enclosures & Sheet Metal,4160000,Medium,High,M. Chen
+SUP-048,Meridian Solutions 48 (Simulated),Mexico,Packaging Materials,2360000,High,Low,A. Rao
+SUP-049,Prime Industries 49 (Simulated),Taiwan,Cooling & Fans,7930000,Medium,Medium,R. Singh
+SUP-050,Crest Manufacturing 50 (Simulated),Malaysia,Power Supply Units,5330000,Medium,Medium,A. Rao

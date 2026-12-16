@@ -1,0 +1,14 @@
+{
+  "50 unique suppliers": true,
+  "600 unique supplier months": true,
+  "80 findings, 72 actions": true,
+  "all supplier FK valid": true,
+  "action links valid": true,
+  "closure evidence": true,
+  "closed findings reconcile": true,
+  "certificate edition dates": true,
+  "score and risk Excel vs CSV": true,
+  "Excel formula errors absent": true,
+  "KPI Excel vs data": true,
+  "Power BI data copies match": true
+}

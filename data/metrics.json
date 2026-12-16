@@ -1,0 +1,55 @@
+{
+  "cutoff_date": "2026-12-01",
+  "suppliers": 50,
+  "countries": 10,
+  "performance_records": 600,
+  "assessments": 50,
+  "certification_records": 50,
+  "audit_findings": 80,
+  "corrective_actions": 72,
+  "findings_without_action": 8,
+  "risk_counts": {
+    "Low": 13,
+    "Medium": 17,
+    "High": 9,
+    "Critical": 11
+  },
+  "certification_counts": {
+    "Missing": 8,
+    "Valid": 24,
+    "Valid - Pending Verification": 5,
+    "Expired": 8,
+    "Valid - Expiring Within 90 Days": 5
+  },
+  "average_score": 69.1,
+  "total_spend_usd": 687680000,
+  "high_critical_spend_usd": 299010000,
+  "high_critical_spend_pct": 43.5,
+  "open_findings": 64,
+  "open_major_critical_findings": 18,
+  "closed_actions": 16,
+  "overdue_actions": 32,
+  "action_closure_rate_pct": 22.2,
+  "expiring_90d": 5,
+  "renewable_pct_weighted": 45.1,
+  "recycling_rate_pct_weighted": 64.3,
+  "total_incidents": 69,
+  "overrides_applied": 34,
+  "lowest_suppliers": [
+    "SUP-035",
+    "SUP-011",
+    "SUP-006",
+    "SUP-050",
+    "SUP-049"
+  ],
+  "highest_suppliers": [
+    "SUP-015",
+    "SUP-021",
+    "SUP-031",
+    "SUP-020",
+    "SUP-019"
+  ],
+  "verification_pending": 8,
+  "effectiveness_review": 2,
+  "implementation_completed": 26
+}

@@ -1,0 +1,81 @@
+audit_id,finding_id,supplier_id,audit_date,assessment_area,finding_description,finding_severity,root_cause,finding_status,supporting_evidence_reference
+SIM-AUD-004-2026,FND-001,SUP-004,2026-09-21,Chemical Storage,Chemical storage bunding / secondary containment deficiency (simulated),Minor,Supplier internal communication gap,Open,SIM-EV-001
+SIM-AUD-044-2026,FND-002,SUP-044,2026-07-11,Hazardous Waste,Hazardous waste storage labelling / manifest gaps observed (simulated),Minor,Procedure not updated,Closed,SIM-EV-002
+SIM-AUD-008-2026,FND-003,SUP-008,2026-02-04,Hazardous Waste,Hazardous waste storage labelling / manifest gaps observed (simulated),Observation,Record retention failure,Open,SIM-EV-003
+SIM-AUD-006-2026,FND-004,SUP-006,2026-07-11,Chemical Storage,Chemical storage bunding / secondary containment deficiency (simulated),Minor,Procedure not updated,Open,SIM-EV-004
+SIM-AUD-049-2026,FND-005,SUP-049,2026-01-12,Monitoring & Measurement,Calibration records missing for monitoring equipment (simulated),Major,Record retention failure,Open,SIM-EV-005
+SIM-AUD-011-2026,FND-006,SUP-011,2026-07-05,Monitoring & Measurement,Calibration records missing for monitoring equipment (simulated),Major,Monitoring not scheduled,Open,SIM-EV-006
+SIM-AUD-042-2026,FND-007,SUP-042,2026-07-13,Emergency Preparedness,Spill-response drill overdue / records unavailable (simulated),Minor,Resource constraint,Open,SIM-EV-007
+SIM-AUD-047-2025,FND-008,SUP-047,2025-12-12,Water & Effluent,Effluent monitoring records incomplete for review period (simulated),Minor,Responsibility unclear,Closed,SIM-EV-008
+SIM-AUD-009-2026,FND-009,SUP-009,2026-06-27,Emergency Preparedness,Spill-response drill overdue / records unavailable (simulated),Major,Responsibility unclear,Open,SIM-EV-009
+SIM-AUD-049-2025,FND-010,SUP-049,2025-11-26,Training & Awareness,Environmental training matrix incomplete for new operators (simulated),Major,Record retention failure,Closed,SIM-EV-010
+SIM-AUD-049-2026,FND-011,SUP-049,2026-04-11,Emergency Preparedness,Spill-response drill overdue / records unavailable (simulated),Major,Training gap,Open,SIM-EV-011
+SIM-AUD-006-2026,FND-012,SUP-006,2026-10-10,Documentation & Records,EMS documented information not under version control (simulated),Observation,Resource constraint,Open,SIM-EV-012
+SIM-AUD-043-2026,FND-013,SUP-043,2026-04-29,Documentation & Records,EMS documented information not under version control (simulated),Observation,Resource constraint,Open,SIM-EV-013
+SIM-AUD-023-2026,FND-014,SUP-023,2026-07-11,Energy & Resource Use,Energy monitoring incomplete for a production line (simulated),Observation,Record retention failure,Closed,SIM-EV-014
+SIM-AUD-011-2026,FND-015,SUP-011,2026-09-03,Training & Awareness,Environmental training matrix incomplete for new operators (simulated),Critical,Training gap,Open,SIM-EV-015
+SIM-AUD-035-2026,FND-016,SUP-035,2026-05-08,Compliance Obligations,Compliance obligations register does not reflect current permit conditions (simulated),Major,Supplier internal communication gap,Open,SIM-EV-016
+SIM-AUD-006-2026,FND-017,SUP-006,2026-01-11,Chemical Storage,Chemical storage bunding / secondary containment deficiency (simulated),Major,Procedure not updated,Open,SIM-EV-017
+SIM-AUD-012-2026,FND-018,SUP-012,2026-02-08,Energy & Resource Use,Energy monitoring incomplete for a production line (simulated),Minor,Resource constraint,Open,SIM-EV-018
+SIM-AUD-009-2025,FND-019,SUP-009,2025-10-21,Water & Effluent,Effluent monitoring records incomplete for review period (simulated),Observation,Monitoring not scheduled,Open,SIM-EV-019
+SIM-AUD-050-2026,FND-020,SUP-050,2026-10-16,Training & Awareness,Environmental training matrix incomplete for new operators (simulated),Minor,Responsibility unclear,Open,SIM-EV-020
+SIM-AUD-023-2026,FND-021,SUP-023,2026-01-09,Water & Effluent,Effluent monitoring records incomplete for review period (simulated),Minor,Supplier internal communication gap,Open,SIM-EV-021
+SIM-AUD-044-2025,FND-022,SUP-044,2025-10-29,Documentation & Records,EMS documented information not under version control (simulated),Minor,Record retention failure,Open,SIM-EV-022
+SIM-AUD-040-2026,FND-023,SUP-040,2026-06-03,Waste Management,Waste segregation inconsistent at production area (simulated),Minor,Responsibility unclear,Closed,SIM-EV-023
+SIM-AUD-023-2026,FND-024,SUP-023,2026-08-11,Hazardous Waste,Hazardous waste storage labelling / manifest gaps observed (simulated),Observation,Training gap,Open,SIM-EV-024
+SIM-AUD-014-2026,FND-025,SUP-014,2026-07-31,Water & Effluent,Effluent monitoring records incomplete for review period (simulated),Observation,Training gap,Open,SIM-EV-025
+SIM-AUD-032-2026,FND-026,SUP-032,2026-06-15,Chemical Storage,Chemical storage bunding / secondary containment deficiency (simulated),Minor,Monitoring not scheduled,Closed,SIM-EV-026
+SIM-AUD-023-2026,FND-027,SUP-023,2026-03-12,Waste Management,Waste segregation inconsistent at production area (simulated),Major,Training gap,Open,SIM-EV-027
+SIM-AUD-047-2026,FND-028,SUP-047,2026-01-26,Waste Management,Waste segregation inconsistent at production area (simulated),Minor,Record retention failure,Open,SIM-EV-028
+SIM-AUD-039-2026,FND-029,SUP-039,2026-10-05,Documentation & Records,EMS documented information not under version control (simulated),Minor,Training gap,Open,SIM-EV-029
+SIM-AUD-050-2026,FND-030,SUP-050,2026-01-25,Energy & Resource Use,Energy monitoring incomplete for a production line (simulated),Minor,Training gap,Open,SIM-EV-030
+SIM-AUD-035-2025,FND-031,SUP-035,2025-10-09,Documentation & Records,EMS documented information not under version control (simulated),Observation,Resource constraint,Open,SIM-EV-031
+SIM-AUD-006-2025,FND-032,SUP-006,2025-11-27,Training & Awareness,Environmental training matrix incomplete for new operators (simulated),Major,Procedure not updated,Open,SIM-EV-032
+SIM-AUD-013-2025,FND-033,SUP-013,2025-10-31,Water & Effluent,Effluent monitoring records incomplete for review period (simulated),Observation,Record retention failure,Open,SIM-EV-033
+SIM-AUD-011-2026,FND-034,SUP-011,2026-02-06,Chemical Storage,Chemical storage bunding / secondary containment deficiency (simulated),Minor,Supplier internal communication gap,Open,SIM-EV-034
+SIM-AUD-038-2026,FND-035,SUP-038,2026-02-18,Emergency Preparedness,Spill-response drill overdue / records unavailable (simulated),Observation,Procedure not updated,Open,SIM-EV-035
+SIM-AUD-033-2026,FND-036,SUP-033,2026-09-29,Hazardous Waste,Hazardous waste storage labelling / manifest gaps observed (simulated),Minor,Supplier internal communication gap,Open,SIM-EV-036
+SIM-AUD-008-2026,FND-037,SUP-008,2026-09-20,Documentation & Records,EMS documented information not under version control (simulated),Minor,Monitoring not scheduled,Open,SIM-EV-037
+SIM-AUD-050-2026,FND-038,SUP-050,2026-06-01,Training & Awareness,Environmental training matrix incomplete for new operators (simulated),Major,Resource constraint,Open,SIM-EV-038
+SIM-AUD-025-2025,FND-039,SUP-025,2025-10-25,Emergency Preparedness,Spill-response drill overdue / records unavailable (simulated),Minor,Resource constraint,Closed,SIM-EV-039
+SIM-AUD-011-2025,FND-040,SUP-011,2025-12-29,Chemical Storage,Chemical storage bunding / secondary containment deficiency (simulated),Observation,Training gap,Closed,SIM-EV-040
+SIM-AUD-043-2026,FND-041,SUP-043,2026-04-23,Energy & Resource Use,Energy monitoring incomplete for a production line (simulated),Minor,Record retention failure,Closed,SIM-EV-041
+SIM-AUD-038-2025,FND-042,SUP-038,2025-12-12,Chemical Storage,Chemical storage bunding / secondary containment deficiency (simulated),Minor,Responsibility unclear,Open,SIM-EV-042
+SIM-AUD-004-2026,FND-043,SUP-004,2026-04-06,Waste Management,Waste segregation inconsistent at production area (simulated),Major,Procedure not updated,Open,SIM-EV-043
+SIM-AUD-038-2026,FND-044,SUP-038,2026-07-22,Documentation & Records,EMS documented information not under version control (simulated),Major,Record retention failure,Closed,SIM-EV-044
+SIM-AUD-004-2026,FND-045,SUP-004,2026-02-09,Training & Awareness,Environmental training matrix incomplete for new operators (simulated),Critical,Record retention failure,Closed,SIM-EV-045
+SIM-AUD-035-2026,FND-046,SUP-035,2026-06-21,Waste Management,Waste segregation inconsistent at production area (simulated),Major,Procedure not updated,Closed,SIM-EV-046
+SIM-AUD-006-2026,FND-047,SUP-006,2026-08-01,Emergency Preparedness,Spill-response drill overdue / records unavailable (simulated),Minor,Training gap,Closed,SIM-EV-047
+SIM-AUD-032-2026,FND-048,SUP-032,2026-06-10,Emergency Preparedness,Spill-response drill overdue / records unavailable (simulated),Observation,Monitoring not scheduled,Open,SIM-EV-048
+SIM-AUD-044-2026,FND-049,SUP-044,2026-06-26,Waste Management,Waste segregation inconsistent at production area (simulated),Major,Training gap,Open,SIM-EV-049
+SIM-AUD-026-2026,FND-050,SUP-026,2026-04-17,Energy & Resource Use,Energy monitoring incomplete for a production line (simulated),Observation,Resource constraint,Closed,SIM-EV-050
+SIM-AUD-048-2026,FND-051,SUP-048,2026-01-13,Waste Management,Waste segregation inconsistent at production area (simulated),Major,Record retention failure,Open,SIM-EV-051
+SIM-AUD-033-2026,FND-052,SUP-033,2026-02-06,Documentation & Records,EMS documented information not under version control (simulated),Observation,Procedure not updated,Closed,SIM-EV-052
+SIM-AUD-043-2025,FND-053,SUP-043,2025-11-22,Hazardous Waste,Hazardous waste storage labelling / manifest gaps observed (simulated),Observation,Record retention failure,Open,SIM-EV-053
+SIM-AUD-042-2026,FND-054,SUP-042,2026-03-24,Monitoring & Measurement,Calibration records missing for monitoring equipment (simulated),Observation,Procedure not updated,Open,SIM-EV-054
+SIM-AUD-008-2026,FND-055,SUP-008,2026-09-26,Emergency Preparedness,Spill-response drill overdue / records unavailable (simulated),Observation,Training gap,Open,SIM-EV-055
+SIM-AUD-011-2026,FND-056,SUP-011,2026-10-28,Training & Awareness,Environmental training matrix incomplete for new operators (simulated),Minor,Supplier internal communication gap,Open,SIM-EV-056
+SIM-AUD-036-2026,FND-057,SUP-036,2026-08-21,Documentation & Records,EMS documented information not under version control (simulated),Observation,Record retention failure,Open,SIM-EV-057
+SIM-AUD-028-2026,FND-058,SUP-028,2026-09-07,Emergency Preparedness,Spill-response drill overdue / records unavailable (simulated),Minor,Supplier internal communication gap,Open,SIM-EV-058
+SIM-AUD-044-2026,FND-059,SUP-044,2026-01-16,Hazardous Waste,Hazardous waste storage labelling / manifest gaps observed (simulated),Minor,Responsibility unclear,Closed,SIM-EV-059
+SIM-AUD-010-2026,FND-060,SUP-010,2026-07-21,Documentation & Records,EMS documented information not under version control (simulated),Minor,Responsibility unclear,Open,SIM-EV-060
+SIM-AUD-011-2026,FND-061,SUP-011,2026-10-06,Chemical Storage,Chemical storage bunding / secondary containment deficiency (simulated),Observation,Procedure not updated,Open,SIM-EV-061
+SIM-AUD-027-2026,FND-062,SUP-027,2026-09-25,Waste Management,Waste segregation inconsistent at production area (simulated),Minor,Monitoring not scheduled,Open,SIM-EV-062
+SIM-AUD-035-2026,FND-063,SUP-035,2026-07-02,Emergency Preparedness,Spill-response drill overdue / records unavailable (simulated),Major,Procedure not updated,Open,SIM-EV-063
+SIM-AUD-006-2026,FND-064,SUP-006,2026-08-18,Water & Effluent,Effluent monitoring records incomplete for review period (simulated),Minor,Procedure not updated,Closed,SIM-EV-064
+SIM-AUD-009-2025,FND-065,SUP-009,2025-10-21,Hazardous Waste,Hazardous waste storage labelling / manifest gaps observed (simulated),Minor,Supplier internal communication gap,Closed,SIM-EV-065
+SIM-AUD-027-2026,FND-066,SUP-027,2026-08-02,Chemical Storage,Chemical storage bunding / secondary containment deficiency (simulated),Minor,Supplier internal communication gap,Open,SIM-EV-066
+SIM-AUD-021-2026,FND-067,SUP-021,2026-06-27,Compliance Obligations,Compliance obligations register does not reflect current permit conditions (simulated),Observation,Procedure not updated,Closed,SIM-EV-067
+SIM-AUD-038-2026,FND-068,SUP-038,2026-08-28,Compliance Obligations,Compliance obligations register does not reflect current permit conditions (simulated),Observation,Monitoring not scheduled,Open,SIM-EV-068
+SIM-AUD-009-2026,FND-069,SUP-009,2026-04-17,Compliance Obligations,Compliance obligations register does not reflect current permit conditions (simulated),Observation,Supplier internal communication gap,Closed,SIM-EV-069
+SIM-AUD-017-2026,FND-070,SUP-017,2026-05-07,Compliance Obligations,Compliance obligations register does not reflect current permit conditions (simulated),Major,Responsibility unclear,Closed,SIM-EV-070
+SIM-AUD-046-2026,FND-071,SUP-046,2026-02-22,Monitoring & Measurement,Calibration records missing for monitoring equipment (simulated),Minor,Record retention failure,Open,SIM-EV-071
+SIM-AUD-017-2025,FND-072,SUP-017,2025-12-02,Documentation & Records,EMS documented information not under version control (simulated),Observation,Record retention failure,Open,SIM-EV-072
+SIM-AUD-008-2025,FND-073,SUP-008,2025-10-12,Compliance Obligations,Compliance obligations register does not reflect current permit conditions (simulated),Major,Training gap,Closed,SIM-EV-073
+SIM-AUD-013-2026,FND-074,SUP-013,2026-09-27,Documentation & Records,EMS documented information not under version control (simulated),Minor,Training gap,Open,SIM-EV-074
+SIM-AUD-042-2026,FND-075,SUP-042,2026-02-14,Monitoring & Measurement,Calibration records missing for monitoring equipment (simulated),Minor,Procedure not updated,Closed,SIM-EV-075
+SIM-AUD-035-2025,FND-076,SUP-035,2025-10-08,Waste Management,Waste segregation inconsistent at production area (simulated),Minor,Monitoring not scheduled,Closed,SIM-EV-076
+SIM-AUD-008-2025,FND-077,SUP-008,2025-10-11,Monitoring & Measurement,Calibration records missing for monitoring equipment (simulated),Minor,Monitoring not scheduled,Open,SIM-EV-077
+SIM-AUD-042-2026,FND-078,SUP-042,2026-02-05,Water & Effluent,Effluent monitoring records incomplete for review period (simulated),Observation,Responsibility unclear,Closed,SIM-EV-078
+SIM-AUD-043-2025,FND-079,SUP-043,2025-12-16,Compliance Obligations,Compliance obligations register does not reflect current permit conditions (simulated),Observation,Training gap,Closed,SIM-EV-079
+SIM-AUD-027-2026,FND-080,SUP-027,2026-10-24,Compliance Obligations,Compliance obligations register does not reflect current permit conditions (simulated),Minor,Training gap,Open,SIM-EV-080

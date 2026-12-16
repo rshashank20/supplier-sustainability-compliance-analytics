@@ -1,0 +1,20 @@
+table,column,definition,unit_or_type
+supplier_master,supplier_id,Unique simulated supplier identifier (SUP-001…SUP-050),Text
+supplier_master,annual_procurement_spend_usd,Simulated annual procurement spend; exposure analysis only,USD/year
+supplier_master,supplier_criticality,Business criticality (High/Medium/Low); used in escalation override,Category
+certification_tracker,certification_status,Formula-derived at cutoff: Valid / Expiring ≤90d / Pending Verification / Expired / Missing,Category
+certification_tracker,standard_edition,"ISO 14001 edition on simulated certificate (2015 during transition, 2026 for recent issues)",Text
+environmental_performance,electricity_kwh / renewable_electricity_kwh,Monthly electricity consumption and renewable portion,kWh/month
+environmental_performance,water_m3,Monthly water consumption,m³/month
+environmental_performance,waste_generated_kg / waste_recycled_kg / hazardous_waste_kg,Monthly waste quantities,kg/month
+environmental_performance,production_output + unit,"Monthly output; unit differs by category (panels, units, k units, tonnes)",Category-specific
+environmental_performance,renewable_electricity_pct,Renewable kWh ÷ total kWh × 100 (formula),%
+environmental_performance,energy/water intensity,Consumption ÷ production output (formula); compare within category,kWh or m³ per unit
+environmental_assessment,8 EMS items,In Place / Partial / Not Evidenced (100/50/0),Category
+environmental_assessment,documentation_completeness_pct,Share of requested evidence received and usable,%
+audit_findings,finding_severity,Critical / Major / Minor / Observation,Category
+corrective_actions,corrective_action_status,"Open / Overdue (implementation late) / Verification Pending / Effectiveness Review / Closed (verified-effective)",Category
+corrective_actions,effectiveness_review,Effective / Partially Effective / Pending Review,Category
+supplier_scorecard,component scores,EMS 30% · Performance 25% · Audit 25% · CAPA 20% (illustrative weights),0–100
+supplier_scorecard,risk_priority,Low/Medium/High/Critical operational review priority incl. overrides,Category
+corrective_actions,actual_closure_date,Recorded implementation completion date; final closure additionally requires verification and effectiveness,date

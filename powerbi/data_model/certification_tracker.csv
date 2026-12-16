@@ -1,0 +1,51 @@
+certificate_id,supplier_id,certification_type,certification_scope,supporting_documentation_reference,issue_date,expiry_date,verification_status,certification_status,standard_edition
+SIM-CERT-001,SUP-001,ISO 14001,Printed Circuit Boards manufacturing site (simulated),NOT-PROVIDED,,,Not Provided,Missing,Not Provided
+SIM-CERT-002,SUP-002,ISO 14001,Semiconductor Assembly manufacturing site (simulated),SIM-DOC-CERT-002,2025-12-15,2028-12-14,Verified,Valid,ISO 14001:2015
+SIM-CERT-003,SUP-003,ISO 14001,Power Supply Units manufacturing site (simulated),SIM-DOC-CERT-003,2025-04-13,2028-04-12,Pending Verification,Valid - Pending Verification,ISO 14001:2015
+SIM-CERT-004,SUP-004,ISO 14001,Enclosures & Sheet Metal manufacturing site (simulated),NOT-PROVIDED,,,Not Provided,Missing,Not Provided
+SIM-CERT-005,SUP-005,ISO 14001,Cables & Connectors manufacturing site (simulated),SIM-DOC-CERT-005,2026-01-11,2029-01-10,Verified,Valid,ISO 14001:2015
+SIM-CERT-006,SUP-006,ISO 14001,Cooling & Fans manufacturing site (simulated),SIM-DOC-CERT-006,2023-03-22,2026-03-21,Pending Verification,Expired,ISO 14001:2015
+SIM-CERT-007,SUP-007,ISO 14001,Storage Devices manufacturing site (simulated),SIM-DOC-CERT-007,2025-10-20,2028-10-19,Verified,Valid,ISO 14001:2015
+SIM-CERT-008,SUP-008,ISO 14001,Packaging Materials manufacturing site (simulated),SIM-DOC-CERT-008,2025-08-19,2028-08-18,Pending Verification,Valid - Pending Verification,ISO 14001:2015
+SIM-CERT-009,SUP-009,ISO 14001,Printed Circuit Boards manufacturing site (simulated),SIM-DOC-CERT-009,2023-06-10,2026-06-09,Verified,Expired,ISO 14001:2015
+SIM-CERT-010,SUP-010,ISO 14001,Semiconductor Assembly manufacturing site (simulated),SIM-DOC-CERT-010,2024-01-08,2027-01-07,Verified,Valid - Expiring Within 90 Days,ISO 14001:2015
+SIM-CERT-011,SUP-011,ISO 14001,Power Supply Units manufacturing site (simulated),NOT-PROVIDED,,,Not Provided,Missing,Not Provided
+SIM-CERT-012,SUP-012,ISO 14001,Enclosures & Sheet Metal manufacturing site (simulated),SIM-DOC-CERT-012,2022-12-07,2025-12-06,Verified,Expired,ISO 14001:2015
+SIM-CERT-013,SUP-013,ISO 14001,Cables & Connectors manufacturing site (simulated),SIM-DOC-CERT-013,2022-12-13,2025-12-12,Verified,Expired,ISO 14001:2015
+SIM-CERT-014,SUP-014,ISO 14001,Cooling & Fans manufacturing site (simulated),SIM-DOC-CERT-014,2025-02-01,2028-02-01,Verified,Valid,ISO 14001:2015
+SIM-CERT-015,SUP-015,ISO 14001,Storage Devices manufacturing site (simulated),SIM-DOC-CERT-015,2026-04-22,2029-04-21,Verified,Valid,ISO 14001:2026
+SIM-CERT-016,SUP-016,ISO 14001,Packaging Materials manufacturing site (simulated),SIM-DOC-CERT-016,2025-01-20,2028-01-20,Verified,Valid,ISO 14001:2015
+SIM-CERT-017,SUP-017,ISO 14001,Printed Circuit Boards manufacturing site (simulated),SIM-DOC-CERT-017,2024-10-20,2027-10-20,Pending Verification,Valid - Pending Verification,ISO 14001:2015
+SIM-CERT-018,SUP-018,ISO 14001,Semiconductor Assembly manufacturing site (simulated),SIM-DOC-CERT-018,2026-03-10,2029-03-09,Verified,Valid,ISO 14001:2015
+SIM-CERT-019,SUP-019,ISO 14001,Power Supply Units manufacturing site (simulated),SIM-DOC-CERT-019,2026-08-23,2029-08-22,Verified,Valid,ISO 14001:2026
+SIM-CERT-020,SUP-020,ISO 14001,Enclosures & Sheet Metal manufacturing site (simulated),SIM-DOC-CERT-020,2026-07-02,2029-07-01,Verified,Valid,ISO 14001:2026
+SIM-CERT-021,SUP-021,ISO 14001,Cables & Connectors manufacturing site (simulated),SIM-DOC-CERT-021,2026-06-20,2029-06-19,Verified,Valid,ISO 14001:2026
+SIM-CERT-022,SUP-022,ISO 14001,Cooling & Fans manufacturing site (simulated),SIM-DOC-CERT-022,2024-01-04,2027-01-03,Verified,Valid - Expiring Within 90 Days,ISO 14001:2015
+SIM-CERT-023,SUP-023,ISO 14001,Storage Devices manufacturing site (simulated),NOT-PROVIDED,,,Not Provided,Missing,Not Provided
+SIM-CERT-024,SUP-024,ISO 14001,Packaging Materials manufacturing site (simulated),SIM-DOC-CERT-024,2026-06-28,2029-06-27,Verified,Valid,ISO 14001:2026
+SIM-CERT-025,SUP-025,ISO 14001,Printed Circuit Boards manufacturing site (simulated),SIM-DOC-CERT-025,2026-01-05,2029-01-04,Verified,Valid,ISO 14001:2015
+SIM-CERT-026,SUP-026,ISO 14001,Semiconductor Assembly manufacturing site (simulated),SIM-DOC-CERT-026,2023-12-31,2026-12-30,Verified,Valid - Expiring Within 90 Days,ISO 14001:2015
+SIM-CERT-027,SUP-027,ISO 14001,Power Supply Units manufacturing site (simulated),NOT-PROVIDED,,,Not Provided,Missing,Not Provided
+SIM-CERT-028,SUP-028,ISO 14001,Enclosures & Sheet Metal manufacturing site (simulated),SIM-DOC-CERT-028,2024-02-24,2027-02-23,Verified,Valid - Expiring Within 90 Days,ISO 14001:2015
+SIM-CERT-029,SUP-029,ISO 14001,Cables & Connectors manufacturing site (simulated),SIM-DOC-CERT-029,2026-01-17,2029-01-16,Verified,Valid,ISO 14001:2015
+SIM-CERT-030,SUP-030,ISO 14001,Cooling & Fans manufacturing site (simulated),SIM-DOC-CERT-030,2026-03-12,2029-03-11,Verified,Valid,ISO 14001:2015
+SIM-CERT-031,SUP-031,ISO 14001,Storage Devices manufacturing site (simulated),SIM-DOC-CERT-031,2026-01-14,2029-01-13,Verified,Valid,ISO 14001:2015
+SIM-CERT-032,SUP-032,ISO 14001,Packaging Materials manufacturing site (simulated),SIM-DOC-CERT-032,2025-02-18,2028-02-18,Pending Verification,Valid - Pending Verification,ISO 14001:2015
+SIM-CERT-033,SUP-033,ISO 14001,Printed Circuit Boards manufacturing site (simulated),SIM-DOC-CERT-033,2026-05-09,2029-05-08,Verified,Valid,ISO 14001:2026
+SIM-CERT-034,SUP-034,ISO 14001,Semiconductor Assembly manufacturing site (simulated),SIM-DOC-CERT-034,2025-10-04,2028-10-03,Verified,Valid,ISO 14001:2015
+SIM-CERT-035,SUP-035,ISO 14001,Power Supply Units manufacturing site (simulated),NOT-PROVIDED,,,Not Provided,Missing,Not Provided
+SIM-CERT-036,SUP-036,ISO 14001,Enclosures & Sheet Metal manufacturing site (simulated),SIM-DOC-CERT-036,2025-09-12,2028-09-11,Verified,Valid,ISO 14001:2015
+SIM-CERT-037,SUP-037,ISO 14001,Cables & Connectors manufacturing site (simulated),SIM-DOC-CERT-037,2025-08-20,2028-08-19,Verified,Valid,ISO 14001:2015
+SIM-CERT-038,SUP-038,ISO 14001,Cooling & Fans manufacturing site (simulated),SIM-DOC-CERT-038,2022-12-25,2025-12-24,Pending Verification,Expired,ISO 14001:2015
+SIM-CERT-039,SUP-039,ISO 14001,Storage Devices manufacturing site (simulated),SIM-DOC-CERT-039,2025-01-31,2028-01-31,Verified,Valid,ISO 14001:2015
+SIM-CERT-040,SUP-040,ISO 14001,Packaging Materials manufacturing site (simulated),SIM-DOC-CERT-040,2024-01-04,2027-01-03,Verified,Valid - Expiring Within 90 Days,ISO 14001:2015
+SIM-CERT-041,SUP-041,ISO 14001,Cooling & Fans manufacturing site (simulated),SIM-DOC-CERT-041,2026-05-04,2029-05-03,Verified,Valid,ISO 14001:2026
+SIM-CERT-042,SUP-042,ISO 14001,Printed Circuit Boards manufacturing site (simulated),SIM-DOC-CERT-042,2023-02-10,2026-02-09,Verified,Expired,ISO 14001:2015
+SIM-CERT-043,SUP-043,ISO 14001,Enclosures & Sheet Metal manufacturing site (simulated),SIM-DOC-CERT-043,2023-01-26,2026-01-25,Verified,Expired,ISO 14001:2015
+SIM-CERT-044,SUP-044,ISO 14001,Printed Circuit Boards manufacturing site (simulated),SIM-DOC-CERT-044,2024-08-22,2027-08-22,Pending Verification,Valid - Pending Verification,ISO 14001:2015
+SIM-CERT-045,SUP-045,ISO 14001,Cooling & Fans manufacturing site (simulated),SIM-DOC-CERT-045,2025-11-26,2028-11-25,Verified,Valid,ISO 14001:2015
+SIM-CERT-046,SUP-046,ISO 14001,Printed Circuit Boards manufacturing site (simulated),SIM-DOC-CERT-046,2026-06-06,2029-06-05,Verified,Valid,ISO 14001:2026
+SIM-CERT-047,SUP-047,ISO 14001,Enclosures & Sheet Metal manufacturing site (simulated),SIM-DOC-CERT-047,2025-09-11,2028-09-10,Verified,Valid,ISO 14001:2015
+SIM-CERT-048,SUP-048,ISO 14001,Packaging Materials manufacturing site (simulated),NOT-PROVIDED,,,Not Provided,Missing,Not Provided
+SIM-CERT-049,SUP-049,ISO 14001,Cooling & Fans manufacturing site (simulated),SIM-DOC-CERT-049,2023-04-30,2026-04-29,Verified,Expired,ISO 14001:2015
+SIM-CERT-050,SUP-050,ISO 14001,Power Supply Units manufacturing site (simulated),NOT-PROVIDED,,,Not Provided,Missing,Not Provided
